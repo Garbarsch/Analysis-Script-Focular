@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Jupyter / local notebook artifacts
+.ipynb_checkpoints/
+.cache/
+.matplotlib/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
